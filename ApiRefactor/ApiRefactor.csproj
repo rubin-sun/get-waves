@@ -15,5 +15,7 @@
   <ItemGroup>
     <Folder Include="App_Data\" />
   </ItemGroup>
-
+	<ItemGroup>
+		<InternalsVisibleTo Include="ApiRefactor.Tests" />
+	</ItemGroup>
 </Project>

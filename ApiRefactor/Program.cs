@@ -1,15 +1,11 @@
 using ApiRefactor.Application;
 using ApiRefactor.Contracts;
 using ApiRefactor.Infrastructure;
-using ApiRefactor.Repositories;
 
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
-builder.Services.Configure<DatabaseOptions>(builder.Configuration.GetSection(DatabaseOptions.SectionName));
-builder.Services.AddScoped<ISqliteConnectionFactory, SqliteConnectionFactory>();
-builder.Services.AddScoped<IWaveRepository, SqliteWaveRepository>();
-builder.Services.AddScoped<IWaveService, WaveService>();
+builder.Services.AddWaveDependencies(builder.Configuration);
 
 var app = builder.Build();
 if (app.Environment.IsDevelopment())
