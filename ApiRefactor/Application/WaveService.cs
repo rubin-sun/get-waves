@@ -1,6 +1,7 @@
 ﻿using ApiRefactor.Contracts;
 using ApiRefactor.Models;
 using ApiRefactor.Repositories;
+using static Microsoft.EntityFrameworkCore.DbLoggerCategory.Database;
 
 namespace ApiRefactor.Application
 {
@@ -18,24 +19,24 @@ namespace ApiRefactor.Application
             return _waveRepository.GetWavesWithPagination(lastWaveDate, lastWaveId, limit);
         }
 
-        public Wave GetWaveById(Guid id)
+        public Wave? GetWaveById(Guid id)
         {
             return _waveRepository.GetById(id);
         }
 
-        public void UpsertWave(WaveUpsertRequest request)
+        public void UpsertWave(UpsertWaveCommand command)
         {
-            var wave = request.Id.HasValue && request.Id.Value != Guid.Empty
-                ? _waveRepository.GetById(request.Id.Value)
+            var wave = command.Id.HasValue && command.Id.Value != Guid.Empty
+                ? _waveRepository.GetById(command.Id.Value)
                 : new Wave();
 
-            if (wave.Id == Guid.Empty)
+            if (wave is null)
             {
                 wave = new Wave();
             }
 
-            wave.SetName(request.Name);
-            wave.SetWaveDate(request.WaveDate ?? wave.WaveDate);
+            wave.SetName(command.Name);
+            wave.SetWaveDate(command.WaveDate ?? wave.WaveDate);
 
             _waveRepository.Upsert(wave);
         }

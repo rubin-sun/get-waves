@@ -36,25 +36,6 @@ namespace ApiRefactor.Tests.ApplicationTests
         }
 
         [Fact]
-        public void UpsertWave_WithoutId_CreatesAndSavesNewWave()
-        {
-            var repository = new FakeWaveRepository();
-            var service = new WaveService(repository);
-            var request = new WaveUpsertRequest
-            {
-                Name = "Created Wave",
-                WaveDate = new DateTime(2026, 2, 25)
-            };
-
-            service.UpsertWave(request);
-
-            Assert.NotNull(repository.UpsertedWave);
-            Assert.NotEqual(Guid.Empty, repository.UpsertedWave!.Id);
-            Assert.Equal("Created Wave", repository.UpsertedWave.Name);
-            Assert.Equal(new DateTime(2026, 2, 25), repository.UpsertedWave.WaveDate);
-        }
-
-        [Fact]
         public void UpsertWave_WithExistingId_UpdatesExistingWaveAndSaves()
         {
             var existingId = Guid.NewGuid();
@@ -62,17 +43,37 @@ namespace ApiRefactor.Tests.ApplicationTests
             var repository = new FakeWaveRepository { GetByIdResult = existing };
             var service = new WaveService(repository);
 
-            service.UpsertWave(new WaveUpsertRequest
+            service.UpsertWave(new UpsertWaveCommand
             {
                 Id = existingId,
                 Name = "Updated",
-                WaveDate = new DateTime(2026, 2, 25)
+                WaveDate = new DateTime(2026, 4, 4)
             });
 
             Assert.NotNull(repository.UpsertedWave);
             Assert.Equal(existingId, repository.UpsertedWave!.Id);
             Assert.Equal("Updated", repository.UpsertedWave.Name);
-            Assert.Equal(new DateTime(2026, 2, 25), repository.UpsertedWave.WaveDate);
+            Assert.Equal(new DateTime(2026, 4, 4), repository.UpsertedWave.WaveDate);
+        }
+
+        [Fact]
+        public void UpsertWave_WithMissingId_CreatesNewWave()
+        {
+            var repository = new FakeWaveRepository
+            {
+                GetByIdResult = null
+            };
+            var service = new WaveService(repository);
+
+            service.UpsertWave(new UpsertWaveCommand
+            {
+                Id = Guid.NewGuid(),
+                Name = "Fallback"
+            });
+
+            Assert.NotNull(repository.UpsertedWave);
+            Assert.NotEqual(Guid.Empty, repository.UpsertedWave!.Id);
+            Assert.Equal("Fallback", repository.UpsertedWave.Name);
         }
 
         private sealed class FakeWaveRepository : IWaveRepository

@@ -3,16 +3,36 @@
   "WorkspaceRootPath": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{5F8B4711-085A-48A6-B2E6-D83BB4E6384D}|ApiRefactor.Tests\\ApiRefactor.Tests.csproj|e:\\personal\\rubin\\coles interview\\apirefactor 6\\apirefactor 6\\repo\\apirefactor.tests\\repositorytests\\sqlitewaverepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8B4711-085A-48A6-B2E6-D83BB4E6384D}|ApiRefactor.Tests\\ApiRefactor.Tests.csproj|solutionrelative:apirefactor.tests\\repositorytests\\sqlitewaverepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F8B4711-085A-48A6-B2E6-D83BB4E6384D}|ApiRefactor.Tests\\ApiRefactor.Tests.csproj|e:\\personal\\rubin\\coles interview\\apirefactor 6\\apirefactor 6\\repo\\apirefactor.tests\\applicationtests\\waveservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F8B4711-085A-48A6-B2E6-D83BB4E6384D}|ApiRefactor.Tests\\ApiRefactor.Tests.csproj|solutionrelative:apirefactor.tests\\applicationtests\\waveservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|e:\\personal\\rubin\\coles interview\\apirefactor 6\\apirefactor 6\\repo\\apirefactor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|solutionrelative:apirefactor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|e:\\personal\\rubin\\coles interview\\apirefactor 6\\apirefactor 6\\repo\\apirefactor\\application\\waveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|solutionrelative:apirefactor\\application\\waveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|e:\\personal\\rubin\\coles interview\\apirefactor 6\\apirefactor 6\\repo\\apirefactor\\repositories\\sqlitewaverepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|solutionrelative:apirefactor\\repositories\\sqlitewaverepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|e:\\personal\\rubin\\coles interview\\apirefactor 6\\apirefactor 6\\repo\\apirefactor\\application\\waveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|solutionrelative:apirefactor\\application\\waveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|e:\\personal\\rubin\\coles interview\\apirefactor 6\\apirefactor 6\\repo\\apirefactor\\repositories\\iwaverepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|solutionrelative:apirefactor\\repositories\\iwaverepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|e:\\personal\\rubin\\coles interview\\apirefactor 6\\apirefactor 6\\repo\\apirefactor\\application\\iwaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|solutionrelative:apirefactor\\application\\iwaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|e:\\personal\\rubin\\coles interview\\apirefactor 6\\apirefactor 6\\repo\\apirefactor\\application\\upsertwavecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|solutionrelative:apirefactor\\application\\upsertwavecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|e:\\personal\\rubin\\coles interview\\apirefactor 6\\apirefactor 6\\repo\\apirefactor\\models\\wave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -23,20 +43,8 @@
       "RelativeMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|solutionrelative:apirefactor\\contracts\\waves.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|e:\\personal\\rubin\\coles interview\\apirefactor 6\\apirefactor 6\\repo\\apirefactor\\repositories\\iwaverepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|solutionrelative:apirefactor\\repositories\\iwaverepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5F8B4711-085A-48A6-B2E6-D83BB4E6384D}|ApiRefactor.Tests\\ApiRefactor.Tests.csproj|e:\\personal\\rubin\\coles interview\\apirefactor 6\\apirefactor 6\\repo\\apirefactor.tests\\repositorytests\\sqlitewaverepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5F8B4711-085A-48A6-B2E6-D83BB4E6384D}|ApiRefactor.Tests\\ApiRefactor.Tests.csproj|solutionrelative:apirefactor.tests\\repositorytests\\sqlitewaverepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|e:\\personal\\rubin\\coles interview\\apirefactor 6\\apirefactor 6\\repo\\apirefactor\\infrastructure\\wavedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|solutionrelative:apirefactor\\infrastructure\\wavedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|e:\\personal\\rubin\\coles interview\\apirefactor 6\\apirefactor 6\\repo\\apirefactor\\infrastructure\\isqliteconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|solutionrelative:apirefactor\\infrastructure\\isqliteconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|e:\\personal\\rubin\\coles interview\\apirefactor 6\\apirefactor 6\\repo\\apirefactor\\infrastructure\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -47,10 +55,6 @@
       "RelativeMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|solutionrelative:apirefactor\\apirefactor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5F8B4711-085A-48A6-B2E6-D83BB4E6384D}|ApiRefactor.Tests\\ApiRefactor.Tests.csproj|e:\\personal\\rubin\\coles interview\\apirefactor 6\\apirefactor 6\\repo\\apirefactor.tests\\applicationtests\\waveservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5F8B4711-085A-48A6-B2E6-D83BB4E6384D}|ApiRefactor.Tests\\ApiRefactor.Tests.csproj|solutionrelative:apirefactor.tests\\applicationtests\\waveservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|e:\\personal\\rubin\\coles interview\\apirefactor 6\\apirefactor 6\\repo\\apirefactor\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|solutionrelative:apirefactor\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
@@ -59,16 +63,8 @@
       "RelativeMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|solutionrelative:apirefactor\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|e:\\personal\\rubin\\coles interview\\apirefactor 6\\apirefactor 6\\repo\\apirefactor\\application\\iwaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|solutionrelative:apirefactor\\application\\iwaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|e:\\personal\\rubin\\coles interview\\apirefactor 6\\apirefactor 6\\repo\\apirefactor\\contracts\\waveupsertrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|solutionrelative:apirefactor\\contracts\\waveupsertrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|e:\\personal\\rubin\\coles interview\\apirefactor 6\\apirefactor 6\\repo\\apirefactor\\infrastructure\\sqliteconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|solutionrelative:apirefactor\\infrastructure\\sqliteconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{452EC2CC-C614-41F1-8C5A-0BA15E521403}|ApiRefactor\\ApiRefactor.csproj|e:\\personal\\rubin\\coles interview\\apirefactor 6\\apirefactor 6\\repo\\apirefactor\\infrastructure\\databaseoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -85,7 +81,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 29,
+          "SelectedChildIndex": 28,
           "Children": [
             {
               "$type": "Bookmark",
@@ -176,70 +172,27 @@
               "Name": "ST:130:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UpsertWaveCommand.cs",
+              "DocumentMoniker": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Application\\UpsertWaveCommand.cs",
+              "RelativeDocumentMoniker": "ApiRefactor\\Application\\UpsertWaveCommand.cs",
+              "ToolTip": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Application\\UpsertWaveCommand.cs",
+              "RelativeToolTip": "ApiRefactor\\Application\\UpsertWaveCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T11:57:48.713Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Waves.cs",
-              "DocumentMoniker": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Contracts\\Waves.cs",
-              "RelativeDocumentMoniker": "ApiRefactor\\Contracts\\Waves.cs",
-              "ToolTip": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Contracts\\Waves.cs",
-              "RelativeToolTip": "ApiRefactor\\Contracts\\Waves.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA7AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-25T11:19:24.094Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "WaveDbContext.cs",
-              "DocumentMoniker": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Infrastructure\\WaveDbContext.cs",
-              "RelativeDocumentMoniker": "ApiRefactor\\Infrastructure\\WaveDbContext.cs",
-              "ToolTip": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Infrastructure\\WaveDbContext.cs",
-              "RelativeToolTip": "ApiRefactor\\Infrastructure\\WaveDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAABCAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-25T10:29:08.66Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "ApiRefactor.csproj",
-              "DocumentMoniker": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\ApiRefactor.csproj",
-              "RelativeDocumentMoniker": "ApiRefactor\\ApiRefactor.csproj",
-              "ToolTip": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\ApiRefactor.csproj",
-              "RelativeToolTip": "ApiRefactor\\ApiRefactor.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-02-25T08:36:11.6Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ISqliteConnectionFactory.cs",
-              "DocumentMoniker": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Infrastructure\\ISqliteConnectionFactory.cs",
-              "RelativeDocumentMoniker": "ApiRefactor\\Infrastructure\\ISqliteConnectionFactory.cs",
-              "ToolTip": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Infrastructure\\ISqliteConnectionFactory.cs",
-              "RelativeToolTip": "ApiRefactor\\Infrastructure\\ISqliteConnectionFactory.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-25T07:29:32.999Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "SqliteWaveRepository.cs",
               "DocumentMoniker": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Repositories\\SqliteWaveRepository.cs",
               "RelativeDocumentMoniker": "ApiRefactor\\Repositories\\SqliteWaveRepository.cs",
               "ToolTip": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Repositories\\SqliteWaveRepository.cs",
               "RelativeToolTip": "ApiRefactor\\Repositories\\SqliteWaveRepository.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAAwCcAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAABkAAAAAAAAAAAAswDMAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-25T07:28:02.31Z",
               "EditorCaption": ""
@@ -252,27 +205,27 @@
               "RelativeDocumentMoniker": "ApiRefactor\\Repositories\\IWaveRepository.cs",
               "ToolTip": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Repositories\\IWaveRepository.cs",
               "RelativeToolTip": "ApiRefactor\\Repositories\\IWaveRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-25T07:25:57.443Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Program.cs",
               "RelativeDocumentMoniker": "ApiRefactor\\Program.cs",
               "ToolTip": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Program.cs",
               "RelativeToolTip": "ApiRefactor\\Program.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAACAAAABLAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-25T05:29:26.726Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 11,
               "Title": "ServiceCollectionExtensions.cs",
               "DocumentMoniker": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Infrastructure\\ServiceCollectionExtensions.cs",
               "RelativeDocumentMoniker": "ApiRefactor\\Infrastructure\\ServiceCollectionExtensions.cs",
@@ -285,46 +238,102 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 1,
               "Title": "WaveServiceTests.cs",
               "DocumentMoniker": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor.Tests\\ApplicationTests\\WaveServiceTests.cs",
               "RelativeDocumentMoniker": "ApiRefactor.Tests\\ApplicationTests\\WaveServiceTests.cs",
               "ToolTip": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor.Tests\\ApplicationTests\\WaveServiceTests.cs",
               "RelativeToolTip": "ApiRefactor.Tests\\ApplicationTests\\WaveServiceTests.cs",
-              "ViewState": "AgIAADAAAAAAAAAAAAAhwEIAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-25T08:31:43.494Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 0,
               "Title": "SqliteWaveRepositoryTests.cs",
               "DocumentMoniker": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor.Tests\\RepositoryTests\\SqliteWaveRepositoryTests.cs",
               "RelativeDocumentMoniker": "ApiRefactor.Tests\\RepositoryTests\\SqliteWaveRepositoryTests.cs",
               "ToolTip": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor.Tests\\RepositoryTests\\SqliteWaveRepositoryTests.cs",
               "RelativeToolTip": "ApiRefactor.Tests\\RepositoryTests\\SqliteWaveRepositoryTests.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowBUAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-25T08:44:49.05Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "WaveService.cs",
               "DocumentMoniker": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Application\\WaveService.cs",
               "RelativeDocumentMoniker": "ApiRefactor\\Application\\WaveService.cs",
               "ToolTip": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Application\\WaveService.cs",
               "RelativeToolTip": "ApiRefactor\\Application\\WaveService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBAAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAqwB8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-25T07:53:10.204Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
+              "Title": "IWaveService.cs",
+              "DocumentMoniker": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Application\\IWaveService.cs",
+              "RelativeDocumentMoniker": "ApiRefactor\\Application\\IWaveService.cs",
+              "ToolTip": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Application\\IWaveService.cs",
+              "RelativeToolTip": "ApiRefactor\\Application\\IWaveService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T07:51:06.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApiRefactor.csproj",
+              "DocumentMoniker": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\ApiRefactor.csproj",
+              "RelativeDocumentMoniker": "ApiRefactor\\ApiRefactor.csproj",
+              "ToolTip": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\ApiRefactor.csproj",
+              "RelativeToolTip": "ApiRefactor\\ApiRefactor.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-25T08:36:11.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WaveDbContext.cs",
+              "DocumentMoniker": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Infrastructure\\WaveDbContext.cs",
+              "RelativeDocumentMoniker": "ApiRefactor\\Infrastructure\\WaveDbContext.cs",
+              "ToolTip": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Infrastructure\\WaveDbContext.cs",
+              "RelativeToolTip": "ApiRefactor\\Infrastructure\\WaveDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:29:08.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Waves.cs",
+              "DocumentMoniker": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Contracts\\Waves.cs",
+              "RelativeDocumentMoniker": "ApiRefactor\\Contracts\\Waves.cs",
+              "ToolTip": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Contracts\\Waves.cs",
+              "RelativeToolTip": "ApiRefactor\\Contracts\\Waves.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T11:19:24.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "Wave.cs",
               "DocumentMoniker": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Models\\Wave.cs",
               "RelativeDocumentMoniker": "ApiRefactor\\Models\\Wave.cs",
@@ -337,7 +346,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 16,
               "Title": "DatabaseOptions.cs",
               "DocumentMoniker": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Infrastructure\\DatabaseOptions.cs",
               "RelativeDocumentMoniker": "ApiRefactor\\Infrastructure\\DatabaseOptions.cs",
@@ -346,32 +355,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-25T07:29:06.26Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "SqliteConnectionFactory.cs",
-              "DocumentMoniker": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Infrastructure\\SqliteConnectionFactory.cs",
-              "RelativeDocumentMoniker": "ApiRefactor\\Infrastructure\\SqliteConnectionFactory.cs",
-              "ToolTip": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Infrastructure\\SqliteConnectionFactory.cs",
-              "RelativeToolTip": "ApiRefactor\\Infrastructure\\SqliteConnectionFactory.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-25T07:30:43.469Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "IWaveService.cs",
-              "DocumentMoniker": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Application\\IWaveService.cs",
-              "RelativeDocumentMoniker": "ApiRefactor\\Application\\IWaveService.cs",
-              "ToolTip": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\Application\\IWaveService.cs",
-              "RelativeToolTip": "ApiRefactor\\Application\\IWaveService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-25T07:51:06.415Z",
               "EditorCaption": ""
             },
             {
@@ -389,7 +372,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\appsettings.Development.json",
               "RelativeDocumentMoniker": "ApiRefactor\\appsettings.Development.json",
@@ -402,7 +385,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "appsettings.json",
               "DocumentMoniker": "E:\\Personal\\Rubin\\Coles interview\\ApiRefactor 6\\ApiRefactor 6\\repo\\ApiRefactor\\appsettings.json",
               "RelativeDocumentMoniker": "ApiRefactor\\appsettings.json",
@@ -415,7 +398,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 17,
               "Title": "Microsoft.NET.TargetFrameworkInference.targets",
               "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\8.0.204\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
               "ToolTip": "C:\\Program Files\\dotnet\\sdk\\8.0.204\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",

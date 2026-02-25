@@ -43,17 +43,11 @@ namespace ApiRefactor.Repositories
             return response;
         }
 
-        public Wave GetById(Guid id)
+        public Wave? GetById(Guid id)
         {
             var wave = _dbContext.Waves
                 .AsNoTracking()
                 .FirstOrDefault(x => x.Id == id);
-
-            if (wave is null)
-            {
-                return new Wave(Guid.Empty, null, default);
-            }
-
             return wave;
         }
 

@@ -6,7 +6,7 @@ namespace ApiRefactor.Application
     public interface IWaveService
     {
         Waves GetWavesWithPagination(DateTime? lastWaveDate, int? lastWaveId, int limit);
-        Wave GetWaveById(Guid id);
-        void UpsertWave(WaveUpsertRequest request);
+        Wave? GetWaveById(Guid id);
+        void UpsertWave(UpsertWaveCommand command);
     }
 }
