@@ -13,9 +13,9 @@ namespace ApiRefactor.Application
             _waveRepository = waveRepository;
         }
 
-        public Waves GetWaves()
+        public Waves GetWavesWithPagination(DateTime? lastWaveDate, int? lastWaveId, int limit)
         {
-            return _waveRepository.GetAll();
+            return _waveRepository.GetWavesWithPagination(lastWaveDate, lastWaveId, limit);
         }
 
         public Wave GetWaveById(Guid id)

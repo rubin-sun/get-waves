@@ -1,6 +1,7 @@
 using ApiRefactor.Application;
 using ApiRefactor.Contracts;
 using ApiRefactor.Infrastructure;
+using System.Collections.Generic;
 
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddEndpointsApiExplorer();
@@ -16,8 +17,15 @@ if (app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 
-app.MapGet("/api/wave", (IWaveService waveService) => waveService.GetWaves())
-    .WithName("GetWaves")
+app.MapGet("/api/getwaves", (DateTime? lastWaveDate, int? lastWaveId, int limit, IWaveService waveService) =>
+{
+    if (limit <= 0)
+        return Results.BadRequest("Limit must be greater than 0");
+
+    var waves = waveService.GetWavesWithPagination(lastWaveDate, lastWaveId, limit);
+    return Results.Ok(waves);
+})
+    .WithName("GetWavesWithPagination")
     .WithOpenApi();
 
 app.MapGet("/api/wave/{id}", (Guid id, IWaveService waveService) => waveService.GetWaveById(id))

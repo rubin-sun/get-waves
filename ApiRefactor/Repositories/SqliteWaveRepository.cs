@@ -1,89 +1,76 @@
-﻿using ApiRefactor.Infrastructure;
+﻿using ApiRefactor.Contracts;
+using ApiRefactor.Infrastructure;
 using ApiRefactor.Models;
+using Microsoft.EntityFrameworkCore;
 
 namespace ApiRefactor.Repositories
 {
     public class SqliteWaveRepository : IWaveRepository
     {
-        private readonly ISqliteConnectionFactory _connectionFactory;
+        private readonly WaveDbContext _dbContext;
 
-        public SqliteWaveRepository(ISqliteConnectionFactory connectionFactory)
+        public SqliteWaveRepository(WaveDbContext dbContext)
         {
-            _connectionFactory = connectionFactory;
+            _dbContext = dbContext;
         }
 
-        public Waves GetAll()
+        public Waves GetWavesWithPagination(DateTime? lastWaveDate, int? lastWaveId, int limit)
         {
-            using var connection = _connectionFactory.CreateConnection();
-            connection.Open();
+            int pageSize = limit; // e.g., 50
+            int fetchSize = pageSize + 1; // fetch one extra
 
-            using var command = connection.CreateCommand();
-            // Get id only since no other columns loaded to Move object.
-            command.CommandText = "select id from waves";
+            var items = _dbContext.Waves
+                .Where(w => lastWaveDate == null
+                         || w.WaveDate > lastWaveDate
+                         || (w.WaveDate == lastWaveDate && w.Id.CompareTo(lastWaveId) > 0))
+                .OrderBy(w => w.WaveDate)
+                .ThenBy(w => w.Id)
+                .Take(fetchSize)
+                .ToList();
 
-            using var reader = command.ExecuteReader();
+            bool hasMore = items.Count() > pageSize;
+            var wavesToRetrun = items.Take(pageSize).ToList();
 
-            var items = new List<Wave>();
-            while (reader.Read())
+            var response = new Waves { Items = wavesToRetrun };
+            if (hasMore)
             {
-                var id = Guid.Parse(reader["id"].ToString()!);
-                // Remove unnecessary data since not used.
-                //var name = reader["name"].ToString();
-                //var waveDate = DateTime.Parse(reader["wavedate"].ToString()!);
-                items.Add(new Wave(id));
+                Wave lastWave = wavesToRetrun?.LastOrDefault();
+                response.LastWaveDate = lastWave.WaveDate;
+                response.LastWaveId = lastWave.Id;
+                response.HasMore = hasMore;
             }
 
-            return new Waves { Items = items };
+            return response;
         }
 
-        // Adding db command parameters for security (sql injection)
         public Wave GetById(Guid id)
         {
-            using var connection = _connectionFactory.CreateConnection();
-            connection.Open();
+            var wave = _dbContext.Waves
+                .AsNoTracking()
+                .FirstOrDefault(x => x.Id == id);
 
-            using var command = connection.CreateCommand();
-            // Use specific column to retrive only necessary data back instead of all columns
-            command.CommandText = "select id, name, wavedate from waves where id = $id";
-            command.Parameters.AddWithValue("$id", id.ToString());
-
-            using var reader = command.ExecuteReader();
-            if (!reader.Read())
+            if (wave is null)
             {
                 return new Wave(Guid.Empty, null, default);
             }
 
-            return new Wave(
-                Guid.Parse(reader["id"].ToString()!),
-                reader["name"].ToString(),
-                DateTime.Parse(reader["wavedate"].ToString()!));
+            return wave;
         }
 
-        // Adding db command parameters for security (sql injection)
         public void Upsert(Wave wave)
         {
-            using var connection = _connectionFactory.CreateConnection();
-            connection.Open();
-
-            using var existsCommand = connection.CreateCommand();
-            existsCommand.CommandText = "select 1 from waves where id = $id";
-            existsCommand.Parameters.AddWithValue("$id", wave.Id.ToString());
-            var exists = existsCommand.ExecuteScalar() is not null;
-
-            using var saveCommand = connection.CreateCommand();
-            if (!exists)
+            var existing = _dbContext.Waves.FirstOrDefault(x => x.Id == wave.Id);
+            if (existing is null)
             {
-                saveCommand.CommandText = "insert into waves (id, name, wavedate) values ($id, $name, $wavedate)";
+                _dbContext.Waves.Add(new Wave(wave.Id, wave.Name, wave.WaveDate));
             }
             else
             {
-                saveCommand.CommandText = "update waves set name = $name, wavedate = $wavedate where id = $id";
+                existing.SetName(wave.Name);
+                existing.SetWaveDate(wave.WaveDate);
             }
 
-            saveCommand.Parameters.AddWithValue("$id", wave.Id.ToString());
-            saveCommand.Parameters.AddWithValue("$name", (object?)wave.Name ?? DBNull.Value);
-            saveCommand.Parameters.AddWithValue("$wavedate", wave.WaveDate.ToString("O"));
-            saveCommand.ExecuteNonQuery();
+            _dbContext.SaveChanges();
         }
     }
 }

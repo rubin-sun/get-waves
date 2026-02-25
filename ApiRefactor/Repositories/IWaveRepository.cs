@@ -1,10 +1,11 @@
-﻿using ApiRefactor.Models;
+﻿using ApiRefactor.Contracts;
+using ApiRefactor.Models;
 
 namespace ApiRefactor.Repositories
 {
     public interface IWaveRepository
     {
-        Waves GetAll();
+        Waves GetWavesWithPagination(DateTime? lastWaveDate, int? lastWaveId, int limit);
         Wave GetById(Guid id);
         void Upsert(Wave wave);
     }

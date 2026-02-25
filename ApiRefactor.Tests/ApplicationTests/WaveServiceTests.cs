@@ -17,7 +17,7 @@ namespace ApiRefactor.Tests.ApplicationTests
             var repository = new FakeWaveRepository { WavesResult = expected };
             var service = new WaveService(repository);
 
-            var result = service.GetWaves();
+            var result = service.GetWavesWithPagination(null, null, 1);
 
             Assert.Same(expected, result);
         }
@@ -81,7 +81,7 @@ namespace ApiRefactor.Tests.ApplicationTests
             public Wave GetByIdResult { get; set; } = new(Guid.Empty, null, default);
             public Wave? UpsertedWave { get; private set; }
 
-            public Waves GetAll() => WavesResult;
+            public Waves GetWavesWithPagination(DateTime? lastWaveDate, int? lastWaveId, int limit) => WavesResult;
 
             public Wave GetById(Guid id) => GetByIdResult;
 
