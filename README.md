@@ -10,3 +10,9 @@ Please highlight your change by committing to a local repository and sending bac
 
 Please do not spend more than 3 hours on this exercise. The goal is to understand HOW you code.
 
+
+More to add for improvement:
+- Error handling
+- Request validation (e.g. FluentValidation)
+- More comments to improve readability and knowledge transfer.
+

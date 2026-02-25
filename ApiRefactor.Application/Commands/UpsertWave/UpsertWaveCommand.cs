@@ -1,4 +1,4 @@
-﻿namespace ApiRefactor.Application
+﻿namespace ApiRefactor.Application.Commands.UpsertWave
 {
     public class UpsertWaveCommand
     {

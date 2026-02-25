@@ -1,7 +1,7 @@
-﻿using ApiRefactor.Models;
+﻿using ApiRefactor.Domain;
 using Microsoft.EntityFrameworkCore;
 
-namespace ApiRefactor.Infrastructure
+namespace ApiRefactor.Infrastructure.Persistence
 {
     public class WaveDbContext : DbContext
     {
@@ -31,7 +31,7 @@ namespace ApiRefactor.Infrastructure
 
                 // Index for improve query performance of GetWaves
                 entity.HasIndex(w => new { w.WaveDate, w.Id }).HasDatabaseName("IX_Waves_WaveDate_WaveId");
-            }) ;
+            });
         }
     }
 }

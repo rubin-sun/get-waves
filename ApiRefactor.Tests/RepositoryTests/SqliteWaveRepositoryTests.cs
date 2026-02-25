@@ -1,6 +1,5 @@
-﻿using ApiRefactor.Infrastructure;
-using ApiRefactor.Models;
-using ApiRefactor.Repositories;
+﻿using ApiRefactor.Domain;
+using ApiRefactor.Infrastructure.Persistence;
 using Microsoft.Data.Sqlite;
 using Microsoft.EntityFrameworkCore;
 
@@ -25,27 +24,29 @@ namespace ApiRefactor.Tests.RepositoryTests
         }
 
         [Fact]
-        public void Upsert_InsertsNewWave()
+        public async Task Upsert_InsertsNewWave()
         {
             var wave = new Wave(Guid.NewGuid(), "New Wave", new DateTime(2026, 2, 25));
 
-            _repository.Upsert(wave);
+            await _repository.UpsertAsync(wave);
 
-            var saved = _repository.GetById(wave.Id);
+            var saved = await _repository.GetWaveByIdAsync(wave.Id);
+            Assert.NotNull(saved);
             Assert.Equal(wave.Id, saved.Id);
             Assert.Equal("New Wave", saved.Name);
             Assert.Equal(new DateTime(2026, 2, 25), saved.WaveDate);
         }
 
         [Fact]
-        public void Upsert_UpdatesExistingWave()
+        public async Task Upsert_UpdatesExistingWave()
         {
             var id = Guid.NewGuid();
-            _repository.Upsert(new Wave(id, "Before", new DateTime(2026, 2, 25)));
+            await _repository.UpsertAsync(new Wave(id, "Before", new DateTime(2026, 2, 25)));
 
-            _repository.Upsert(new Wave(id, "After", new DateTime(2026, 2, 26)));
+            await _repository.UpsertAsync(new Wave(id, "After", new DateTime(2026, 2, 26)));
 
-            var saved = _repository.GetById(id);
+            var saved = await _repository.GetWaveByIdAsync(id);
+            Assert.NotNull(saved);
             Assert.Equal(id, saved.Id);
             Assert.Equal("After", saved.Name);
             Assert.Equal(new DateTime(2026, 2, 26), saved.WaveDate);

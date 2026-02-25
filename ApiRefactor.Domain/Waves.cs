@@ -1,6 +1,4 @@
-﻿using ApiRefactor.Models;
-
-namespace ApiRefactor.Contracts
+﻿namespace ApiRefactor.Domain
 {
     public class Waves
     {

@@ -1,11 +1,10 @@
-﻿using ApiRefactor.Contracts;
-using ApiRefactor.Infrastructure;
-using ApiRefactor.Models;
+﻿using ApiRefactor.Application.Abstractions;
+using ApiRefactor.Domain;
 using Microsoft.EntityFrameworkCore;
 
-namespace ApiRefactor.Repositories
+namespace ApiRefactor.Infrastructure.Persistence
 {
-    public class SqliteWaveRepository : IWaveRepository
+    public class SqliteWaveRepository : IWaveQueryRepository, IWaveCommandRepository
     {
         private readonly WaveDbContext _dbContext;
 
@@ -14,19 +13,25 @@ namespace ApiRefactor.Repositories
             _dbContext = dbContext;
         }
 
-        public Waves GetWavesWithPagination(DateTime? lastWaveDate, int? lastWaveId, int limit)
+        public async Task<Waves> GetWavesWithPaginationAsync(DateTime? lastWaveDate, Guid? lastWaveId, int limit)
         {
             int pageSize = limit; // e.g., 50
             int fetchSize = pageSize + 1; // fetch one extra
 
-            var items = _dbContext.Waves
+            var items = await _dbContext.Waves
+                .AsNoTracking()
                 .Where(w => lastWaveDate == null
                          || w.WaveDate > lastWaveDate
-                         || (w.WaveDate == lastWaveDate && w.Id.CompareTo(lastWaveId) > 0))
+                         || (w.WaveDate == lastWaveDate && w.Id > lastWaveId))
                 .OrderBy(w => w.WaveDate)
                 .ThenBy(w => w.Id)
                 .Take(fetchSize)
-                .ToList();
+                .ToListAsync();
+
+            if (!items.Any())
+            {
+                return new Waves();
+            }
 
             bool hasMore = items.Count() > pageSize;
             var wavesToRetrun = items.Take(pageSize).ToList();
@@ -43,17 +48,21 @@ namespace ApiRefactor.Repositories
             return response;
         }
 
-        public Wave? GetById(Guid id)
+        public async Task<Wave?> GetWaveByIdAsync(Guid id, bool readOnly = false)
         {
-            var wave = _dbContext.Waves
-                .AsNoTracking()
-                .FirstOrDefault(x => x.Id == id);
-            return wave;
+            IQueryable<Wave> query = _dbContext.Waves;
+
+            if (readOnly)
+            {
+                query = query.AsNoTracking();
+            }
+
+            return await query.FirstOrDefaultAsync(x => x.Id == id);
         }
 
-        public void Upsert(Wave wave)
+        public async Task UpsertAsync(Wave wave)
         {
-            var existing = _dbContext.Waves.FirstOrDefault(x => x.Id == wave.Id);
+            var existing = await _dbContext.Waves.FirstOrDefaultAsync(x => x.Id == wave.Id);
             if (existing is null)
             {
                 _dbContext.Waves.Add(new Wave(wave.Id, wave.Name, wave.WaveDate));
@@ -64,7 +73,7 @@ namespace ApiRefactor.Repositories
                 existing.SetWaveDate(wave.WaveDate);
             }
 
-            _dbContext.SaveChanges();
+            await _dbContext.SaveChangesAsync();
         }
     }
 }
